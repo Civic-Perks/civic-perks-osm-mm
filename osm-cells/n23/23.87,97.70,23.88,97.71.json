@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":23.87,"west":97.7,"north":23.88,"east":97.71},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2014630592",23.87034,97.70889,"","amenity/ferry_terminal"],["way/941574961",23.87084,97.70823,"村墓地","landuse/cemetery"]]}

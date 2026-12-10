@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":20.87,"west":92.29,"north":20.88,"east":92.3},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5121901801",20.87571,92.29741,"","amenity/hospital"],["node/12169802648",20.87903,92.29806,"Teknaf New Terminal","highway/bus_stop"]]}

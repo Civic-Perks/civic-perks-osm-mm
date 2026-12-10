@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":16.25,"west":95.23,"north":16.26,"east":95.24},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5331092213",16.25565,95.23741,"","amenity/ferry_terminal"],["way/1338144476",16.25758,95.23061,"","amenity/school"]]}
